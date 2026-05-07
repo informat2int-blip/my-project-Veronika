@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Мистецтво підтримки</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎨 Мистецтво і Україна</h1>
+</header>
+
+<nav>
+    <a href="Підтримка ЗСУ.html">Головна</a>
+</nav>
+
+<section class="main">
+
+<h2>Художники та митці</h2>
+
+<div class="card">
+    <h3>Олег Шупляк</h3>
+
+        <p>Олег Шупляк — заслужений український художник, який активно підтримує Збройні Сили України та благодійні ініціативи. Він організовував виставки-продажі за кордоном, а виручені кошти спрямовував на допомогу Україні та ЗСУ.
+        </p>
+            <p>Ключові факти його внеску у перемогу:
+                <li type="square">2022, Люксембург: персональна виставка-продаж картин у рамках заходу Charity event Luxembourg for Ukraine. Усі кошти від продажу були передані на підтримку України. 
+                </li>
+                <li type="square">2022, Лондон: участь у колективній виставці UK for Ukraine: Support Through Art. Виручені кошти спрямовані на допомогу ЗСУ. 
+                </li>
+                <li type="square"2022, Берлін:: виставка «Серце України» у Берлінській філармонії, також у благодійному форматі. 
+                </li>
+                <li type="square">2021–2023: численні акції підтримки дітей зі сходу України, поранених бійців та військових. 
+                </li>
+            </p>
+
+    <img src="https://volyn.com.ua/content/thumbs/1500x1000/d/5z/epplrw-100x-1-1087x724-bjhsfqrjheh3emydu6jzrzvxahtge5zd.jpg" width="560">
+        <div><i> <font color="silver"> Фото із сторінки "Газета Волинь" </font></i></div>
+
+    <iframe width="560" height="315" src="https://www.youtube.com/watch?v=RTswxEAPKWA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+    </iframe>
+		<div><i><font color="silver">Відео взято з YouTube каналу "Наталя Бордунова"</div>
+</div>
+<!-- Ваш блок-->
+
+</section>
+
+</body>
+</html>
